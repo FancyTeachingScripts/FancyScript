@@ -45,7 +45,7 @@
     \end{tikzpicture}%
 }
 
-\newcommand{\QrcodeScript}[4]{
+\newcommand{\QrcodeScript}[4]{%
     \begin{tikzpicture}[remember picture, overlay]
         \node[anchor=north east] 
             at ([xshift=#2, yshift=#3]current page.north east |- sectionstart) 
@@ -53,11 +53,11 @@
     \end{tikzpicture}%
 }
 
-\newcommand{\Qrcode}[4]{
+\newcommand{\Qrcode}[4]{%
     \ifbeamer
-        \QrcodeBeamer{#4}
+        \QrcodeBeamer{#4}%
     \else
-        \QrcodeScript{#1}{#2}{#3}{#4}
+        \QrcodeScript{#1}{#2}{#3}{#4}%
     \fi
 }
 
@@ -66,12 +66,12 @@
 % #2 [xshift right]
 % #3 [yshift up]
 % #4 {url without https://}
-\NewDocumentCommand{\UrlAndCode}{ D<>{1cm} O{-1cm} O{0.5cm} m}{
-    \href{https://#4}{\url{#4}}
+\NewDocumentCommand{\UrlAndCode}{ D<>{1cm} O{-1cm} O{0.5cm} m}{%
+    \href{https://#4}{\url{#4}}%
     \ifqrcodes
-        \iftoggle{preview}{}{
-            \Qrcode{#1}{#2}{#3}{#4}
-        }
+        \iftoggle{preview}{}{%
+            \Qrcode{#1}{#2}{#3}{#4}%
+        }%
     \fi
 }
 

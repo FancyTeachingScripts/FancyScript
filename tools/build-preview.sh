@@ -38,7 +38,7 @@ FILES=(
   presentation_noaufraeumen_mtg.tex
   presentation_noaufraeumen-bright_mtg.tex
   print_students-cover_mtg.tex
-  print_solution-cover_mtg.tex
+  print_solution_mtg.tex
 )
 
 cleanup() {

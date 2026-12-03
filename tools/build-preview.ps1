@@ -29,7 +29,7 @@ $files = @(
     "presentation_noaufraeumen.tex",
     "presentation_noaufraeumen-bright.tex",
     "print_students-cover.tex",
-    "print_solution-cover.tex"
+    "print_solution.tex"
 )
 
 bash "$scriptDir/gen-main.sh" $genDir @files
